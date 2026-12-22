@@ -1,0 +1,18 @@
+{"dataset_version":"synthetic-policy-v1.0","case_id":"zh-01","question":"正式员工每年有多少天带薪年假？","relevant_sources":["annual_leave.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"zh-02","question":"连续请三天年假要提前多久申请？","relevant_sources":["annual_leave.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"zh-03","question":"买一台 7000 元的办公设备需要谁批准、要几家报价？","relevant_sources":["procurement.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"zh-04","question":"公司笔记本丢失后多久内报告，工单里要写什么？","relevant_sources":["information_security.md","incident_reporting.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"zh-05","question":"在家访问公司内部系统时，要使用什么网络和认证方式？","relevant_sources":["remote_work.md","information_security.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"zh-06","question":"公司的产假时长和产假工资发放规则是什么？","relevant_sources":[],"expected_answerability":false}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"en-01","question":"What is the nightly hotel cap for a domestic business trip?","relevant_sources":["travel_expenses.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"en-02","question":"When is monthly salary paid?","relevant_sources":["payroll.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"en-03","question":"How soon after joining must I finish security training?","relevant_sources":["onboarding.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"en-04","question":"Compare the notice periods for a three-day vacation and an international business trip.","relevant_sources":["annual_leave.md","travel_expenses.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"en-05","question":"When are unused vacation days no longer valid after carryover?","relevant_sources":["annual_leave.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"en-06","question":"Which dependants qualify for company dental insurance?","relevant_sources":[],"expected_answerability":false}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"ja-01","question":"在宅勤務は週に何日まで認められますか？","relevant_sources":["remote_work.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"ja-02","question":"情報セキュリティ事故のチケットには何を記載しますか？","relevant_sources":["incident_reporting.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"ja-03","question":"インシデントの最初のレビューは何日以内ですか？","relevant_sources":["incident_reporting.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"ja-04","question":"銀行口座変更の締切と、出張領収書の提出期限を教えてください。","relevant_sources":["payroll.md","travel_expenses.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"ja-05","question":"新入社員の必須セキュリティ研修は入社後いつまでに完了しますか？","relevant_sources":["onboarding.md"],"expected_answerability":true}
+{"dataset_version":"synthetic-policy-v1.0","case_id":"ja-06","question":"従業員の引っ越し費用はいくらまで補助されますか？","relevant_sources":[],"expected_answerability":false}

@@ -1,0 +1,2 @@
+evaluation/datasets/*.json text eol=lf
+evaluation/datasets/*.jsonl text eol=lf

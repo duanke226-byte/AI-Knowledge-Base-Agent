@@ -1,0 +1,7 @@
+{
+  "version": "v11-retrieval-challenge-1.0.0",
+  "sha256": "2319000e1b608f5fc5b95f6582a4deedba3a2a18382cba19f1ff4af542acc5f0",
+  "documents": 96,
+  "dev": 6,
+  "holdout": 10
+}

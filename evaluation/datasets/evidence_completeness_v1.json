@@ -1,0 +1,13 @@
+{
+  "version": "evidence-completeness-v1.0.0",
+  "cases": [
+    ["E01", "md", "Emergency freezer transfer", "Where are emergency freezer samples transferred?", "Emergency freezer samples are transferred to laboratory D4.", "Only sealed vials cleared by the quality supervisor are eligible."],
+    ["E02", "md", "Night shuttle reimbursement", "What is the night shuttle reimbursement amount?", "The night shuttle reimbursement is 28 credits per trip.", "Eligibility requires a shift ending after 23:00 and a signed attendance record."],
+    ["E03", "docx", "Calibration equipment handback", "Where should calibration equipment be returned?", "Calibration equipment is returned to the metrology desk.", "The protective sleeve must remain attached until acceptance."],
+    ["E04", "docx", "Remote archive mailbox", "How long does the remote archive mailbox retain receipts?", "The remote archive mailbox holds receipts for 30 calendar days.", "The retention clock starts after the auditor confirms receipt."],
+    ["E05", "table", "Freight desk pickup", "When does the freight desk release pallet XK-44?", "XK-44\t17:30", "Release time means local time and applies only to refrigerated pallets."],
+    ["E06", "table", "Portable scanner loans", "What is the portable scanner Q7 daily loan ceiling?", "Q7\t12 credits", "Daily ceiling excludes damaged equipment and is unavailable to visitors."],
+    ["E07", "pdf", "Field specimen receiving", "Where are field specimen deliveries accepted?", "Field specimen deliveries are accepted at Door 6.", "The receiving window opens only after the sterile transport seal is checked."],
+    ["E08", "pdf", "Temporary depot badge", "When does a temporary depot badge expire?", "A temporary depot badge expires after 48 hours.", "The period begins at activation and excludes weekends."]
+  ]
+}

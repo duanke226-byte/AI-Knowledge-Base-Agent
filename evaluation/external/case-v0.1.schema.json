@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "External business evaluation case v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "case_id", "dataset", "native_question_id", "origin", "group_id", "split", "question_language", "question", "answerability", "reference_answer", "evidence", "tags", "scope", "annotation_provenance"],
+  "properties": {
+    "schema_version": {"const": "external-business-v0.1"},
+    "case_id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "dataset": {"type": "string", "minLength": 1},
+    "native_question_id": {"type": "string", "minLength": 1},
+    "origin": {"enum": ["public_original", "manual_supplement", "synthetic_challenge"]},
+    "group_id": {"type": "string", "minLength": 1},
+    "split": {"enum": ["dev", "final"]},
+    "question_language": {"enum": ["zh", "en", "ja"]},
+    "question": {"type": "string", "minLength": 1},
+    "answerability": {"enum": ["answerable", "partial", "unanswerable", "conflicting"]},
+    "reference_answer": {"type": ["string", "null"]},
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["document_id", "locator", "text", "kind"],
+        "properties": {
+          "document_id": {"type": "string", "minLength": 1},
+          "locator": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "page": {"type": "integer", "minimum": 1},
+              "char_start": {"type": "integer", "minimum": 0},
+              "char_end": {"type": "integer", "minimum": 1},
+              "annotation_char_start": {"type": "integer", "minimum": 0},
+              "annotation_char_end": {"type": "integer", "minimum": 1},
+              "native_span_id": {"type": "string"}
+            }
+          },
+          "text": {"type": ["string", "null"]},
+          "kind": {"enum": ["publisher_page_and_excerpt", "numeric_page_anchor_probe", "publisher_clause_span", "publisher_dialogue_span", "publisher_document_only", "manual_source_excerpt"]}
+        }
+      }
+    },
+    "tags": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["split", "only_document_ids"],
+      "properties": {
+        "split": {"enum": ["dev", "final"]},
+        "only_document_ids": {"type": ["array", "null"], "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "annotation_provenance": {"type": "object"}
+  },
+  "allOf": [
+    {"if": {"properties": {"answerability": {"const": "unanswerable"}}}, "then": {"properties": {"reference_answer": {"type": "null"}, "evidence": {"maxItems": 0}}}},
+    {"if": {"properties": {"answerability": {"enum": ["answerable", "partial", "conflicting"]}}}, "then": {"properties": {"reference_answer": {"type": "string", "minLength": 1}, "evidence": {"minItems": 1}}}}
+  ]
+}

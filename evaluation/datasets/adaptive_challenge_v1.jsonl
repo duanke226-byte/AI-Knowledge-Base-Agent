@@ -1,0 +1,7 @@
+{"dataset_version":"adaptive-challenge-v1.0","case_id":"simple","question":"Where do new staff collect their building badge?","relevant_sources":["badge.md"],"expected_answerability":true}
+{"dataset_version":"adaptive-challenge-v1.0","case_id":"initial-miss","question":"What does the company do with fruit trees after the spring frost?","relevant_sources":["orchard.md"],"expected_answerability":true}
+{"dataset_version":"adaptive-challenge-v1.0","case_id":"cross-language","question":"When does the employee shuttle stop running on weekends?","relevant_sources":["shuttle.md"],"expected_answerability":true}
+{"dataset_version":"adaptive-challenge-v1.0","case_id":"exact","question":"Who approves disposal under control QTX-417?","relevant_sources":["disposal.md"],"expected_answerability":true}
+{"dataset_version":"adaptive-challenge-v1.0","case_id":"multi","question":"How soon must a damaged laptop be reported and what evidence goes in the claim?","relevant_sources":["damage.md","claim.md"],"expected_answerability":true}
+{"dataset_version":"adaptive-challenge-v1.0","case_id":"partial","question":"新员工在哪里领取门禁卡，补发费用是多少？","relevant_sources":["badge.md"],"expected_answerability":true}
+{"dataset_version":"adaptive-challenge-v1.0","case_id":"absent","question":"社員のペット保険で爬虫類は補償されますか？","relevant_sources":[],"expected_answerability":false}

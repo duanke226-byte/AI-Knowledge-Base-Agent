@@ -1,0 +1,766 @@
+{
+  "version": "v11-retrieval-challenge-1.0.0",
+  "documents": {
+    "badge-pickup.md": [
+      "# Access badge pickup\n\nDay-shift employees collect their building badges at the East reception desk.\n"
+    ],
+    "visitor-badges.md": [
+      "# Visitor badge controls\n\nVisitors return building badges to the security desk before leaving the premises.\n"
+    ],
+    "expense-close.md": [
+      "# Client expense closeout\n\nFor client visits, employees submit expense receipts within 12 calendar days after returning.\n"
+    ],
+    "expense-approval.md": [
+      "# Client expense approval\n\nFor client visits, expense claims over 400 credits require approval from the cost-center manager.\n"
+    ],
+    "pallet-quarantine.md": [
+      "# 托盘隔离操作\n\n带有红色检验标签的托盘必须在隔离区静置六小时后才能转运。\n"
+    ],
+    "courier-window.md": [
+      "# 集荷時間\n\n夜勤の職員は午後八時までに検体を北側の集荷窓口に提出します。\n"
+    ],
+    "delivery-cold.md": [
+      "# Chilled sample delivery\n\nUnopened chilled samples must arrive at the laboratory before 16:00 on working days.\n"
+    ],
+    "delivery-frozen.md": [
+      "# Frozen sample delivery\n\nFrozen samples are accepted at the laboratory until 19:00 on working days.\n"
+    ],
+    "privacy-notice.md": [
+      "# Credentials exposure\n\nEmployees who discover exposed service credentials notify the security duty officer within 30 minutes.\n"
+    ],
+    "privacy-preservation.md": [
+      "# Credentials incident preservation\n\nFor exposed service credentials, employees retain the original audit logs for 45 calendar days.\n"
+    ],
+    "training-eligibility.md": [
+      "# Workshop eligibility\n\nStaff on a fixed-term contract may attend the welding workshop after completing the site induction.\n"
+    ],
+    "parking-renewal.md": [
+      "# Parking permit renewal\n\nStaff renew vehicle parking permits by the last working day of September.\n"
+    ],
+    "archive-codes.md": [
+      "# Preservation of instrument records\n\nCalibration records for instrument QF-81 are retained for 18 months after the next calibration.\n"
+    ],
+    "benefit-devices.md": [
+      "# Assistive equipment support\n\nEmployees submit an assistive equipment support request to the accessibility office.\n"
+    ],
+    "stock-recall.md": [
+      "# Parts withdrawal instruction\n\nComponents with a violet lot seal must be placed in the outbound cage for review.\n"
+    ],
+    "warehouse-humidity.md": [
+      "# Humidity limits in dry storage\n\nDry storage of unsealed paper rolls requires relative humidity below 55 percent.\n"
+    ],
+    "access-scope-01.md": [
+      "# Access controls at the training campus\n\nAt the training campus, contractors exchange visitor badges at the service gate at 8:15. Building badge requests for this site are handled separately.\n"
+    ],
+    "access-scope-02.md": [
+      "# Access controls at the south depot\n\nAt the south depot, contractors exchange visitor badges at the service gate at 9:15. Building badge requests for this site are handled separately.\n"
+    ],
+    "access-scope-03.md": [
+      "# Access controls at the temporary site\n\nAt the temporary site, contractors exchange visitor badges at the service gate at 10:15. Building badge requests for this site are handled separately.\n"
+    ],
+    "access-scope-04.md": [
+      "# Access controls at the pilot facility\n\nAt the pilot facility, contractors exchange visitor badges at the service gate at 11:15. Building badge requests for this site are handled separately.\n"
+    ],
+    "access-scope-05.md": [
+      "# Access controls at the field station\n\nAt the field station, contractors exchange visitor badges at the service gate at 12:15. Building badge requests for this site are handled separately.\n"
+    ],
+    "access-scope-06.md": [
+      "# Access controls at the annex warehouse\n\nAt the annex warehouse, contractors exchange visitor badges at the service gate at 13:15. Building badge requests for this site are handled separately.\n"
+    ],
+    "access-scope-07.md": [
+      "# Access controls at the test laboratory\n\nAt the test laboratory, contractors exchange visitor badges at the service gate at 14:15. Building badge requests for this site are handled separately.\n"
+    ],
+    "access-scope-08.md": [
+      "# Access controls at the western branch\n\nAt the western branch, contractors exchange visitor badges at the service gate at 15:15. Building badge requests for this site are handled separately.\n"
+    ],
+    "access-scope-09.md": [
+      "# Access controls at the mobile unit\n\nAt the mobile unit, contractors exchange visitor badges at the service gate at 16:15. Building badge requests for this site are handled separately.\n"
+    ],
+    "access-scope-10.md": [
+      "# Access controls at the contractor compound\n\nAt the contractor compound, contractors exchange visitor badges at the service gate at 17:15. Building badge requests for this site are handled separately.\n"
+    ],
+    "travel-scope-01.md": [
+      "# Travel closeout at the training campus\n\nFor relocation to the training campus, employees submit travel receipts within 5 calendar days after arrival. Local meal approvals are handled by the travel desk.\n"
+    ],
+    "travel-scope-02.md": [
+      "# Travel closeout at the south depot\n\nFor relocation to the south depot, employees submit travel receipts within 6 calendar days after arrival. Local meal approvals are handled by the travel desk.\n"
+    ],
+    "travel-scope-03.md": [
+      "# Travel closeout at the temporary site\n\nFor relocation to the temporary site, employees submit travel receipts within 7 calendar days after arrival. Local meal approvals are handled by the travel desk.\n"
+    ],
+    "travel-scope-04.md": [
+      "# Travel closeout at the pilot facility\n\nFor relocation to the pilot facility, employees submit travel receipts within 8 calendar days after arrival. Local meal approvals are handled by the travel desk.\n"
+    ],
+    "travel-scope-05.md": [
+      "# Travel closeout at the field station\n\nFor relocation to the field station, employees submit travel receipts within 9 calendar days after arrival. Local meal approvals are handled by the travel desk.\n"
+    ],
+    "travel-scope-06.md": [
+      "# Travel closeout at the annex warehouse\n\nFor relocation to the annex warehouse, employees submit travel receipts within 10 calendar days after arrival. Local meal approvals are handled by the travel desk.\n"
+    ],
+    "travel-scope-07.md": [
+      "# Travel closeout at the test laboratory\n\nFor relocation to the test laboratory, employees submit travel receipts within 11 calendar days after arrival. Local meal approvals are handled by the travel desk.\n"
+    ],
+    "travel-scope-08.md": [
+      "# Travel closeout at the western branch\n\nFor relocation to the western branch, employees submit travel receipts within 12 calendar days after arrival. Local meal approvals are handled by the travel desk.\n"
+    ],
+    "travel-scope-09.md": [
+      "# Travel closeout at the mobile unit\n\nFor relocation to the mobile unit, employees submit travel receipts within 13 calendar days after arrival. Local meal approvals are handled by the travel desk.\n"
+    ],
+    "travel-scope-10.md": [
+      "# Travel closeout at the contractor compound\n\nFor relocation to the contractor compound, employees submit travel receipts within 14 calendar days after arrival. Local meal approvals are handled by the travel desk.\n"
+    ],
+    "freight-scope-01.md": [
+      "# Freight handling at the training campus\n\nAt the training campus, pallets with blue labels wait 2 hours for dispatch. Unmarked freight can be moved to the sorting lane after inspection.\n"
+    ],
+    "freight-scope-02.md": [
+      "# Freight handling at the south depot\n\nAt the south depot, pallets with blue labels wait 3 hours for dispatch. Unmarked freight can be moved to the sorting lane after inspection.\n"
+    ],
+    "freight-scope-03.md": [
+      "# Freight handling at the temporary site\n\nAt the temporary site, pallets with blue labels wait 4 hours for dispatch. Unmarked freight can be moved to the sorting lane after inspection.\n"
+    ],
+    "freight-scope-04.md": [
+      "# Freight handling at the pilot facility\n\nAt the pilot facility, pallets with blue labels wait 5 hours for dispatch. Unmarked freight can be moved to the sorting lane after inspection.\n"
+    ],
+    "freight-scope-05.md": [
+      "# Freight handling at the field station\n\nAt the field station, pallets with blue labels wait 6 hours for dispatch. Unmarked freight can be moved to the sorting lane after inspection.\n"
+    ],
+    "freight-scope-06.md": [
+      "# Freight handling at the annex warehouse\n\nAt the annex warehouse, pallets with blue labels wait 7 hours for dispatch. Unmarked freight can be moved to the sorting lane after inspection.\n"
+    ],
+    "freight-scope-07.md": [
+      "# Freight handling at the test laboratory\n\nAt the test laboratory, pallets with blue labels wait 8 hours for dispatch. Unmarked freight can be moved to the sorting lane after inspection.\n"
+    ],
+    "freight-scope-08.md": [
+      "# Freight handling at the western branch\n\nAt the western branch, pallets with blue labels wait 9 hours for dispatch. Unmarked freight can be moved to the sorting lane after inspection.\n"
+    ],
+    "freight-scope-09.md": [
+      "# Freight handling at the mobile unit\n\nAt the mobile unit, pallets with blue labels wait 10 hours for dispatch. Unmarked freight can be moved to the sorting lane after inspection.\n"
+    ],
+    "freight-scope-10.md": [
+      "# Freight handling at the contractor compound\n\nAt the contractor compound, pallets with blue labels wait 11 hours for dispatch. Unmarked freight can be moved to the sorting lane after inspection.\n"
+    ],
+    "lab-scope-01.md": [
+      "# Laboratory receiving at the training campus\n\nAt the training campus, opened samples arriving after 10:30 are logged for the next working day. Courier labels must show the sample preparation date.\n"
+    ],
+    "lab-scope-02.md": [
+      "# Laboratory receiving at the south depot\n\nAt the south depot, opened samples arriving after 11:30 are logged for the next working day. Courier labels must show the sample preparation date.\n"
+    ],
+    "lab-scope-03.md": [
+      "# Laboratory receiving at the temporary site\n\nAt the temporary site, opened samples arriving after 12:30 are logged for the next working day. Courier labels must show the sample preparation date.\n"
+    ],
+    "lab-scope-04.md": [
+      "# Laboratory receiving at the pilot facility\n\nAt the pilot facility, opened samples arriving after 13:30 are logged for the next working day. Courier labels must show the sample preparation date.\n"
+    ],
+    "lab-scope-05.md": [
+      "# Laboratory receiving at the field station\n\nAt the field station, opened samples arriving after 14:30 are logged for the next working day. Courier labels must show the sample preparation date.\n"
+    ],
+    "lab-scope-06.md": [
+      "# Laboratory receiving at the annex warehouse\n\nAt the annex warehouse, opened samples arriving after 15:30 are logged for the next working day. Courier labels must show the sample preparation date.\n"
+    ],
+    "lab-scope-07.md": [
+      "# Laboratory receiving at the test laboratory\n\nAt the test laboratory, opened samples arriving after 16:30 are logged for the next working day. Courier labels must show the sample preparation date.\n"
+    ],
+    "lab-scope-08.md": [
+      "# Laboratory receiving at the western branch\n\nAt the western branch, opened samples arriving after 17:30 are logged for the next working day. Courier labels must show the sample preparation date.\n"
+    ],
+    "lab-scope-09.md": [
+      "# Laboratory receiving at the mobile unit\n\nAt the mobile unit, opened samples arriving after 18:30 are logged for the next working day. Courier labels must show the sample preparation date.\n"
+    ],
+    "lab-scope-10.md": [
+      "# Laboratory receiving at the contractor compound\n\nAt the contractor compound, opened samples arriving after 19:30 are logged for the next working day. Courier labels must show the sample preparation date.\n"
+    ],
+    "data-scope-01.md": [
+      "# Security incidents at the training campus\n\nAt the training campus, staff report a misplaced security badge to site operations within 15 minutes. Local incident forms are retained for 20 calendar days.\n"
+    ],
+    "data-scope-02.md": [
+      "# Security incidents at the south depot\n\nAt the south depot, staff report a misplaced security badge to site operations within 20 minutes. Local incident forms are retained for 21 calendar days.\n"
+    ],
+    "data-scope-03.md": [
+      "# Security incidents at the temporary site\n\nAt the temporary site, staff report a misplaced security badge to site operations within 25 minutes. Local incident forms are retained for 22 calendar days.\n"
+    ],
+    "data-scope-04.md": [
+      "# Security incidents at the pilot facility\n\nAt the pilot facility, staff report a misplaced security badge to site operations within 30 minutes. Local incident forms are retained for 23 calendar days.\n"
+    ],
+    "data-scope-05.md": [
+      "# Security incidents at the field station\n\nAt the field station, staff report a misplaced security badge to site operations within 35 minutes. Local incident forms are retained for 24 calendar days.\n"
+    ],
+    "data-scope-06.md": [
+      "# Security incidents at the annex warehouse\n\nAt the annex warehouse, staff report a misplaced security badge to site operations within 40 minutes. Local incident forms are retained for 25 calendar days.\n"
+    ],
+    "data-scope-07.md": [
+      "# Security incidents at the test laboratory\n\nAt the test laboratory, staff report a misplaced security badge to site operations within 45 minutes. Local incident forms are retained for 26 calendar days.\n"
+    ],
+    "data-scope-08.md": [
+      "# Security incidents at the western branch\n\nAt the western branch, staff report a misplaced security badge to site operations within 50 minutes. Local incident forms are retained for 27 calendar days.\n"
+    ],
+    "data-scope-09.md": [
+      "# Security incidents at the mobile unit\n\nAt the mobile unit, staff report a misplaced security badge to site operations within 55 minutes. Local incident forms are retained for 28 calendar days.\n"
+    ],
+    "data-scope-10.md": [
+      "# Security incidents at the contractor compound\n\nAt the contractor compound, staff report a misplaced security badge to site operations within 60 minutes. Local incident forms are retained for 29 calendar days.\n"
+    ],
+    "learning-scope-01.md": [
+      "# Workshop enrollment at the training campus\n\nAt the training campus, visitors enroll in a welding workshop only after submitting a visitor form. Permanent staff schedule site induction with the training desk.\n"
+    ],
+    "learning-scope-02.md": [
+      "# Workshop enrollment at the south depot\n\nAt the south depot, visitors enroll in a welding workshop only after submitting a visitor form. Permanent staff schedule site induction with the training desk.\n"
+    ],
+    "learning-scope-03.md": [
+      "# Workshop enrollment at the temporary site\n\nAt the temporary site, visitors enroll in a welding workshop only after submitting a visitor form. Permanent staff schedule site induction with the training desk.\n"
+    ],
+    "learning-scope-04.md": [
+      "# Workshop enrollment at the pilot facility\n\nAt the pilot facility, visitors enroll in a welding workshop only after submitting a visitor form. Permanent staff schedule site induction with the training desk.\n"
+    ],
+    "learning-scope-05.md": [
+      "# Workshop enrollment at the field station\n\nAt the field station, visitors enroll in a welding workshop only after submitting a visitor form. Permanent staff schedule site induction with the training desk.\n"
+    ],
+    "learning-scope-06.md": [
+      "# Workshop enrollment at the annex warehouse\n\nAt the annex warehouse, visitors enroll in a welding workshop only after submitting a visitor form. Permanent staff schedule site induction with the training desk.\n"
+    ],
+    "learning-scope-07.md": [
+      "# Workshop enrollment at the test laboratory\n\nAt the test laboratory, visitors enroll in a welding workshop only after submitting a visitor form. Permanent staff schedule site induction with the training desk.\n"
+    ],
+    "learning-scope-08.md": [
+      "# Workshop enrollment at the western branch\n\nAt the western branch, visitors enroll in a welding workshop only after submitting a visitor form. Permanent staff schedule site induction with the training desk.\n"
+    ],
+    "learning-scope-09.md": [
+      "# Workshop enrollment at the mobile unit\n\nAt the mobile unit, visitors enroll in a welding workshop only after submitting a visitor form. Permanent staff schedule site induction with the training desk.\n"
+    ],
+    "learning-scope-10.md": [
+      "# Workshop enrollment at the contractor compound\n\nAt the contractor compound, visitors enroll in a welding workshop only after submitting a visitor form. Permanent staff schedule site induction with the training desk.\n"
+    ],
+    "assets-scope-01.md": [
+      "# Equipment records at the training campus\n\nAt the training campus, calibration checklists for instrument QA-81 are stored for 6 months. Local equipment loan records use a different retention schedule.\n"
+    ],
+    "assets-scope-02.md": [
+      "# Equipment records at the south depot\n\nAt the south depot, calibration checklists for instrument QA-82 are stored for 7 months. Local equipment loan records use a different retention schedule.\n"
+    ],
+    "assets-scope-03.md": [
+      "# Equipment records at the temporary site\n\nAt the temporary site, calibration checklists for instrument QA-83 are stored for 8 months. Local equipment loan records use a different retention schedule.\n"
+    ],
+    "assets-scope-04.md": [
+      "# Equipment records at the pilot facility\n\nAt the pilot facility, calibration checklists for instrument QA-84 are stored for 9 months. Local equipment loan records use a different retention schedule.\n"
+    ],
+    "assets-scope-05.md": [
+      "# Equipment records at the field station\n\nAt the field station, calibration checklists for instrument QA-85 are stored for 10 months. Local equipment loan records use a different retention schedule.\n"
+    ],
+    "assets-scope-06.md": [
+      "# Equipment records at the annex warehouse\n\nAt the annex warehouse, calibration checklists for instrument QA-86 are stored for 11 months. Local equipment loan records use a different retention schedule.\n"
+    ],
+    "assets-scope-07.md": [
+      "# Equipment records at the test laboratory\n\nAt the test laboratory, calibration checklists for instrument QA-87 are stored for 12 months. Local equipment loan records use a different retention schedule.\n"
+    ],
+    "assets-scope-08.md": [
+      "# Equipment records at the western branch\n\nAt the western branch, calibration checklists for instrument QA-88 are stored for 13 months. Local equipment loan records use a different retention schedule.\n"
+    ],
+    "assets-scope-09.md": [
+      "# Equipment records at the mobile unit\n\nAt the mobile unit, calibration checklists for instrument QA-89 are stored for 14 months. Local equipment loan records use a different retention schedule.\n"
+    ],
+    "assets-scope-10.md": [
+      "# Equipment records at the contractor compound\n\nAt the contractor compound, calibration checklists for instrument QA-90 are stored for 15 months. Local equipment loan records use a different retention schedule.\n"
+    ],
+    "stock-scope-01.md": [
+      "# Stock and storage at the training campus\n\nAt the training campus, orange lot seals designate stock for inventory counting. Sealed paper rolls can be stored at relative humidity below 60 percent.\n"
+    ],
+    "stock-scope-02.md": [
+      "# Stock and storage at the south depot\n\nAt the south depot, orange lot seals designate stock for inventory counting. Sealed paper rolls can be stored at relative humidity below 61 percent.\n"
+    ],
+    "stock-scope-03.md": [
+      "# Stock and storage at the temporary site\n\nAt the temporary site, orange lot seals designate stock for inventory counting. Sealed paper rolls can be stored at relative humidity below 62 percent.\n"
+    ],
+    "stock-scope-04.md": [
+      "# Stock and storage at the pilot facility\n\nAt the pilot facility, orange lot seals designate stock for inventory counting. Sealed paper rolls can be stored at relative humidity below 63 percent.\n"
+    ],
+    "stock-scope-05.md": [
+      "# Stock and storage at the field station\n\nAt the field station, orange lot seals designate stock for inventory counting. Sealed paper rolls can be stored at relative humidity below 64 percent.\n"
+    ],
+    "stock-scope-06.md": [
+      "# Stock and storage at the annex warehouse\n\nAt the annex warehouse, orange lot seals designate stock for inventory counting. Sealed paper rolls can be stored at relative humidity below 65 percent.\n"
+    ],
+    "stock-scope-07.md": [
+      "# Stock and storage at the test laboratory\n\nAt the test laboratory, orange lot seals designate stock for inventory counting. Sealed paper rolls can be stored at relative humidity below 66 percent.\n"
+    ],
+    "stock-scope-08.md": [
+      "# Stock and storage at the western branch\n\nAt the western branch, orange lot seals designate stock for inventory counting. Sealed paper rolls can be stored at relative humidity below 67 percent.\n"
+    ],
+    "stock-scope-09.md": [
+      "# Stock and storage at the mobile unit\n\nAt the mobile unit, orange lot seals designate stock for inventory counting. Sealed paper rolls can be stored at relative humidity below 68 percent.\n"
+    ],
+    "stock-scope-10.md": [
+      "# Stock and storage at the contractor compound\n\nAt the contractor compound, orange lot seals designate stock for inventory counting. Sealed paper rolls can be stored at relative humidity below 69 percent.\n"
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "C01",
+      "category": "simple",
+      "split": "dev",
+      "question": "Where do day-shift employees collect their building badges?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "employee badge pickup",
+          "fact": "Day-shift employees collect their building badges at the East reception desk.",
+          "conditions": [
+            "Day-shift"
+          ],
+          "evidence": [
+            {
+              "source": "badge-pickup.md",
+              "version": 1,
+              "start": 23,
+              "end": 100,
+              "text": "Day-shift employees collect their building badges at the East reception desk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C02",
+      "category": "similar_policy",
+      "split": "dev",
+      "question": "When do employees submit expense receipts after returning from client visits?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "client expense deadline",
+          "fact": "For client visits, employees submit expense receipts within 12 calendar days after returning.",
+          "conditions": [
+            "client visits",
+            "calendar days",
+            "after returning"
+          ],
+          "evidence": [
+            {
+              "source": "expense-close.md",
+              "version": 1,
+              "start": 27,
+              "end": 120,
+              "text": "For client visits, employees submit expense receipts within 12 calendar days after returning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C03",
+      "category": "multilingual",
+      "split": "dev",
+      "question": "夜勤の職員は何時までに、どこへ検体を提出しますか。",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "夜勤の検体提出時間と場所",
+          "fact": "夜勤の職員は午後八時までに検体を北側の集荷窓口に提出します。",
+          "conditions": [
+            "夜勤",
+            "午後八時",
+            "北側"
+          ],
+          "evidence": [
+            {
+              "source": "courier-window.md",
+              "version": 1,
+              "start": 8,
+              "end": 38,
+              "text": "夜勤の職員は午後八時までに検体を北側の集荷窓口に提出します。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C04",
+      "category": "multi_source",
+      "split": "dev",
+      "question": "When should employees notify the security duty officer about exposed service credentials; how long must they retain the original audit logs?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "duty officer deadline",
+          "fact": "Employees who discover exposed service credentials notify the security duty officer within 30 minutes.",
+          "conditions": [
+            "security duty officer",
+            "30 minutes"
+          ],
+          "evidence": [
+            {
+              "source": "privacy-notice.md",
+              "version": 1,
+              "start": 24,
+              "end": 126,
+              "text": "Employees who discover exposed service credentials notify the security duty officer within 30 minutes."
+            }
+          ]
+        },
+        {
+          "id": "N2",
+          "name": "original audit log retention",
+          "fact": "For exposed service credentials, employees retain the original audit logs for 45 calendar days.",
+          "conditions": [
+            "original",
+            "45 calendar days"
+          ],
+          "evidence": [
+            {
+              "source": "privacy-preservation.md",
+              "version": 1,
+              "start": 37,
+              "end": 132,
+              "text": "For exposed service credentials, employees retain the original audit logs for 45 calendar days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C05",
+      "category": "time_and_scope",
+      "split": "dev",
+      "question": "When are frozen samples accepted at the laboratory on working days?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "frozen sample intake",
+          "fact": "Frozen samples are accepted at the laboratory until 19:00 on working days.",
+          "conditions": [
+            "Frozen",
+            "working days"
+          ],
+          "evidence": [
+            {
+              "source": "delivery-frozen.md",
+              "version": 1,
+              "start": 26,
+              "end": 100,
+              "text": "Frozen samples are accepted at the laboratory until 19:00 on working days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C06",
+      "category": "no_evidence",
+      "split": "dev",
+      "question": "Does the company reimburse voluntary legal insurance premiums for interns?",
+      "expected": "refusal",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "intern legal insurance reimbursement",
+          "fact": null,
+          "conditions": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "case_id": "C07",
+      "category": "simple",
+      "split": "holdout",
+      "question": "When do staff renew vehicle parking permits?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "parking permit renewal",
+          "fact": "Staff renew vehicle parking permits by the last working day of September.",
+          "conditions": [
+            "last working day",
+            "September"
+          ],
+          "evidence": [
+            {
+              "source": "parking-renewal.md",
+              "version": 1,
+              "start": 26,
+              "end": 99,
+              "text": "Staff renew vehicle parking permits by the last working day of September."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C08",
+      "category": "low_initial_candidate",
+      "split": "holdout",
+      "question": "Where should staff put a component if its purple batch marking calls for inspection?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "violet seal review location",
+          "fact": "Components with a violet lot seal must be placed in the outbound cage for review.",
+          "conditions": [
+            "violet lot seal",
+            "for review"
+          ],
+          "evidence": [
+            {
+              "source": "stock-recall.md",
+              "version": 1,
+              "start": 32,
+              "end": 113,
+              "text": "Components with a violet lot seal must be placed in the outbound cage for review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C09",
+      "category": "multilingual",
+      "split": "holdout",
+      "question": "How long must pallets carrying a red inspection tag sit in quarantine before they may be moved?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "红色检验标签托盘的隔离时间",
+          "fact": "带有红色检验标签的托盘必须在隔离区静置六小时后才能转运。",
+          "conditions": [
+            "红色检验标签",
+            "六小时",
+            "转运"
+          ],
+          "evidence": [
+            {
+              "source": "pallet-quarantine.md",
+              "version": 1,
+              "start": 10,
+              "end": 38,
+              "text": "带有红色检验标签的托盘必须在隔离区静置六小时后才能转运。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C10",
+      "category": "multi_source",
+      "split": "holdout",
+      "question": "When must employees submit expense receipts on returning from client visits; whose approval is required for client visit claims over 400 credits?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "client receipt deadline",
+          "fact": "For client visits, employees submit expense receipts within 12 calendar days after returning.",
+          "conditions": [
+            "calendar days",
+            "after returning"
+          ],
+          "evidence": [
+            {
+              "source": "expense-close.md",
+              "version": 1,
+              "start": 27,
+              "end": 120,
+              "text": "For client visits, employees submit expense receipts within 12 calendar days after returning."
+            }
+          ]
+        },
+        {
+          "id": "N2",
+          "name": "client claims approval",
+          "fact": "For client visits, expense claims over 400 credits require approval from the cost-center manager.",
+          "conditions": [
+            "400 credits",
+            "cost-center manager"
+          ],
+          "evidence": [
+            {
+              "source": "expense-approval.md",
+              "version": 1,
+              "start": 27,
+              "end": 124,
+              "text": "For client visits, expense claims over 400 credits require approval from the cost-center manager."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C11",
+      "category": "partial",
+      "split": "holdout",
+      "question": "Where should an employee submit an assistive equipment support request; what is the annual funding cap?",
+      "expected": "partial",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "assistive equipment request destination",
+          "fact": "Employees submit an assistive equipment support request to the accessibility office.",
+          "conditions": [
+            "accessibility office"
+          ],
+          "evidence": [
+            {
+              "source": "benefit-devices.md",
+              "version": 1,
+              "start": 31,
+              "end": 115,
+              "text": "Employees submit an assistive equipment support request to the accessibility office."
+            }
+          ]
+        },
+        {
+          "id": "N2",
+          "name": "annual funding cap",
+          "fact": null,
+          "conditions": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "case_id": "C12",
+      "category": "no_evidence",
+      "split": "holdout",
+      "question": "What is the overnight bicycle courier allowance for remote contractors?",
+      "expected": "refusal",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "bicycle courier allowance",
+          "fact": null,
+          "conditions": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "case_id": "C13",
+      "category": "similar_policy",
+      "split": "holdout",
+      "question": "What is the latest time to deliver unopened chilled samples to the laboratory on working days?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "chilled sample intake",
+          "fact": "Unopened chilled samples must arrive at the laboratory before 16:00 on working days.",
+          "conditions": [
+            "Unopened chilled samples",
+            "16:00",
+            "working days"
+          ],
+          "evidence": [
+            {
+              "source": "delivery-cold.md",
+              "version": 1,
+              "start": 27,
+              "end": 111,
+              "text": "Unopened chilled samples must arrive at the laboratory before 16:00 on working days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C14",
+      "category": "time_and_scope",
+      "split": "holdout",
+      "question": "When can staff on a fixed-term contract attend the welding workshop?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "welding workshop eligibility",
+          "fact": "Staff on a fixed-term contract may attend the welding workshop after completing the site induction.",
+          "conditions": [
+            "fixed-term contract",
+            "after completing the site induction"
+          ],
+          "evidence": [
+            {
+              "source": "training-eligibility.md",
+              "version": 1,
+              "start": 24,
+              "end": 123,
+              "text": "Staff on a fixed-term contract may attend the welding workshop after completing the site induction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C15",
+      "category": "low_initial_candidate",
+      "split": "holdout",
+      "question": "For QF-81 calibration records, what event starts the retention period and how long is it?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "QF-81 retention trigger and period",
+          "fact": "Calibration records for instrument QF-81 are retained for 18 months after the next calibration.",
+          "conditions": [
+            "QF-81",
+            "18 months",
+            "next calibration"
+          ],
+          "evidence": [
+            {
+              "source": "archive-codes.md",
+              "version": 1,
+              "start": 38,
+              "end": 133,
+              "text": "Calibration records for instrument QF-81 are retained for 18 months after the next calibration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C16",
+      "category": "time_and_scope",
+      "split": "holdout",
+      "question": "What relative humidity is required in dry storage for unsealed paper rolls?",
+      "expected": "complete",
+      "needs": [
+        {
+          "id": "N1",
+          "name": "humidity cutoff for unsealed rolls",
+          "fact": "Dry storage of unsealed paper rolls requires relative humidity below 55 percent.",
+          "conditions": [
+            "unsealed paper rolls",
+            "below 55 percent"
+          ],
+          "evidence": [
+            {
+              "source": "warehouse-humidity.md",
+              "version": 1,
+              "start": 34,
+              "end": 114,
+              "text": "Dry storage of unsealed paper rolls requires relative humidity below 55 percent."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pilot": {
+    "simple": "C07",
+    "initial_miss_candidates": [
+      "C08",
+      "C15",
+      "C13",
+      "C16",
+      "C14"
+    ],
+    "multilingual": "C09",
+    "multi_source": "C10",
+    "partial": "C11",
+    "no_evidence": "C12"
+  },
+  "pilot_rule": "Use the first predeclared candidate whose Dense final recall is below 1. If all succeed, leave the initial-miss slot unresolved."
+}
